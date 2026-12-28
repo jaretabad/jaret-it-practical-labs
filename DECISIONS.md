@@ -163,6 +163,21 @@ Keep advertisements and emerging-tool reviews in the existing Ads ChatGPT projec
 
 ---
 
+## D-010 — Real-world personal IT case studies complement the numbered labs
+
+**Decision date:** 2026-12-27  
+**Status:** OWNER-APPROVED DIRECTION
+
+Create a permanent [Real-World IT Case Studies](case-studies/README.md) portfolio category for meaningful, authorized, owner-performed personal-system troubleshooting. Keep it separate from the numbered labs, guided coursework, simulated cases, product/client work and production employment claims.
+
+Use a single self-contained sanitized document per case by default; the category index defines admission and publication criteria. Preserve original private evidence outside this public repository. Document facts, hypotheses, outcomes and limitations explicitly.
+
+**Rationale:** Genuine troubleshooting can demonstrate transferable skills without inventing lab milestones or disrupting the learning path.
+
+**Effect on priority:** No change to Course 3 checkpoints, Module 01, Lab 03, Support Operations or Lab 01–12 sequence; no new paid resources or learning-track activation.
+
+---
+
 ## Decision-log maintenance
 
 Add a new decision only when the choice is material enough that a future conversation would benefit from knowing **what was decided and why**.

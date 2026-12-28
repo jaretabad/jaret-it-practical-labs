@@ -1,6 +1,6 @@
 # Jaret IT Practical Labs — Current Project Status
 
-Last updated: 2026-10-23
+Last updated: 2026-12-27
 
 ## Purpose and authority
 
@@ -176,6 +176,12 @@ Update this section when the real account/resource state changes.
 - Claim only skills and results that were actually performed, validated, documented, and can be explained.
 - Do not present labs, Qwiklabs, simulations, or self-directed projects as production employment experience.
 - Preserve completed labs and study artifacts; do not redo them unless a later task genuinely requires a targeted refresh or extension.
+
+## Complementary portfolio checkpoint — Real-World IT Case Studies
+
+- Owner-approved complementary category: [Real-World IT Case Studies](case-studies/README.md).
+- [RW-01 — Windows Endpoint Security & Browser Redirection](case-studies/01-endpoint-security-browser-redirection.md): real personal endpoint case; operational remediation completed and targeted final audit passed 10/10 checks on 2026-12-27. Root cause remains unproven; private raw evidence stays outside Git.
+- This milestone does not mark any course, module, lab or enterprise security technology completed. The immediate learning priority and paused Coursera checkpoint below are unchanged.
 
 ## Immediate next action
 
