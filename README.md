@@ -72,6 +72,15 @@ Lab 02 applies a structured, layered troubleshooting method to controlled networ
 
 [Open Lab 02 — Network Troubleshooting Casebook](02_Network_Troubleshooting_Casebook/README.md)
 
+## Real-World IT Case Studies
+
+This complementary portfolio category records troubleshooting on authorized personal systems, distinct from the numbered labs and simulated cases. Each case is documented with sanitized evidence, verified outcomes, and explicit limitations.
+
+- [RW-01 — Windows Endpoint Security & Browser Redirection](case-studies/01-endpoint-security-browser-redirection.md) — personal endpoint investigation, PUA containment, browser recovery, and targeted post-remediation validation.
+- [Case study index and publication criteria](case-studies/README.md)
+
+Personal-device work demonstrates practical skills, not production employment or enterprise administration experience.
+
 ## Primary learning direction
 
 The roadmap develops progressively toward:

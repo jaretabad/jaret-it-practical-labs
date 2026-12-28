@@ -90,6 +90,13 @@ A completed troubleshooting project focused on layered network diagnosis across 
 
 - [Lab 02 guide](02_Network_Troubleshooting_Casebook/README.md)
 
+### Real-World IT Case Studies
+
+A separate category for reviewed, sanitized case studies of genuine authorized personal-system troubleshooting, without changing the numbered lab sequence.
+
+- [Real-World IT Case Studies index](case-studies/README.md)
+- [RW-01 — Windows Endpoint Security & Browser Redirection](case-studies/01-endpoint-security-browser-redirection.md)
+
 ## How learning work becomes portfolio evidence
 
 Not every course exercise or guided lab should become a public portfolio project.
