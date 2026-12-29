@@ -35,7 +35,16 @@ The primary path remains:
 
 `IT Support foundations → Windows → Networking → Operating Systems → Enterprise Identity → Microsoft 365 / Entra ID → Endpoint Management → Azure → SaaS / Integrations → Automation → Security / Capstone`
 
-The Google IT Support Professional Certificate remains the current foundational course path. Detailed module-level progress is intentionally maintained only in `PROJECT-STATUS.md` to avoid documentation drift.
+The Google IT Support Professional Certificate remains a foundational course path and an optional credential objective, not the sole driver of skill development. Existing progress and formal completion requirements are preserved; use structured courses selectively alongside scenario-based learning, without claiming uncompleted credentials. Detailed module-level progress is intentionally maintained only in `PROJECT-STATUS.md` to avoid documentation drift.
+
+### Learning strategy — AI-Assisted Technology Immersion (pilot)
+
+Use existing labs, realistic scenarios and relevant learning gaps to drive just-in-time theory, guided implementation, troubleshooting, verification and progressively more independent reuse. Preserve the primary IT Support → Cloud / Systems / Identity → Security sequence and the immediate entry-level job objective. Product delivery remains separate under D-009.
+
+- **Subject allocation:** initially about 70% IT / Cloud / Support Operations and 30% complementary AI / automation, adjustable by readiness, job opportunities and progress.
+- **Method allocation:** a separate starting target of about 70% practical work, 20% focused theory / reference study, and 10% consolidation / transfer / documentation across both subjects. These are flexible pilot estimates, not rigid requirements or research-derived optimal ratios; increase foundational study when safety or understanding requires it.
+- Learn programming progressively in context: PowerShell for Windows / Microsoft administration; Python for APIs, data and AI; SQL for data queries; JavaScript / TypeScript when web or integration work warrants it. Focus on understanding, safe modification, testing and debugging rather than memorizing rarely used syntax. Do not require all languages before starting practical work.
+- No new standalone portfolio project is required to run the pilot. Reuse Module 01, Lab 03, Support Operations and existing evidence where relevant; start new labs only when justified. The pilot's current status and review checkpoint belong in `PROJECT-STATUS.md`; teaching behavior belongs in the extended ChatGPT policy.
 
 ## Lab sequence
 
@@ -188,10 +197,10 @@ Learn foundational AI literacy, practical prompt/API usage, Python, LLM concepts
 
 ### Proposed sequence (subject to readiness and verification)
 
-1. Free AI fundamentals and responsible-use concepts, with Microsoft Learn as a natural fit for the Azure/Microsoft 365 direction.
-2. APIs, Python/data handling, authentication, permission boundaries and practical integration safety.
-3. Generative AI and LLM evaluation; grounding/RAG; failure modes and privacy.
-4. Agentic AI and tools/workflows, observability, security and cost control.
+1. Free AI fundamentals and responsible-use concepts, with Microsoft Learn as a natural fit for the Azure/Microsoft 365 direction. Introduce relevant integration fundamentals early when a practical learning gap is identified; no need to finish an entire course first.
+2. HTTP requests/responses, methods and status codes; REST APIs, JSON payloads, webhooks vs polling, authentication vs authorization, Python/data handling, permission boundaries and practical integration safety. Begin with synthetic data and local/mock exercises, then add validation, errors, retries, idempotency and logs; confirm understanding before live integration.
+3. Deterministic workflow and business automation (e.g., n8n learning resources and safe local exercises), then generative AI and LLM evaluation; grounding/RAG; failure modes and privacy.
+4. Agentic AI and tools/workflows, observability, security and cost control. Use Hugging Face AI Agents Course and Microsoft AI Agents for Beginners selectively after relevant prerequisites; verify current resource requirements and avoid paid/cloud consumption without authorization.
 5. Optional professional certification only after checking current exam availability, exam value, price, prerequisites and fit with job-market goals.
 6. A small sanitized independent demonstration or portfolio-worthy lab **only when** it shows meaningful transferable technical competence.
 
@@ -203,7 +212,7 @@ Product implementation may reveal an academic learning gap; transfer only the ge
 
 Research advertisements and third-party offers in the ChatGPT Ads radar; corporate-wide opportunity triage and reusable radar rules live in the private [Software Company — Corporate HQ](https://github.com/jaretabad/software-company-corporate-hq). Product-specific decisions remain in product repositories, never in this professional learning portfolio.
 
-**Priority protection:** Keep the verified Course 3 / Module 01 / Lab 03 checkpoints intact. Adding this future track does **not** mark AI study started, modify any module completion, or authorize paid resources.
+**Priority protection:** Keep the verified Course 3 / Module 01 / Lab 03 checkpoints intact. Refining the track and approving the pilot does **not** mark AI study started, modify any module completion, or authorize paid resources.
 
 ## Portfolio evidence strategy
 

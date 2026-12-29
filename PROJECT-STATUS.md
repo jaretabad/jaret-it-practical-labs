@@ -1,6 +1,6 @@
 # Jaret IT Practical Labs — Current Project Status
 
-Last updated: 2026-12-27
+Last updated: 2026-12-29
 
 ## Purpose and authority
 
@@ -47,8 +47,8 @@ All portfolio work must remain clearly represented as hands-on learning, self-di
 
 - Module 01 — Enterprise Identity & Microsoft Cloud Foundations
   - **Current temporary priority while Coursera subscription access is unavailable.**
-  - Begin with the conceptual / course-style learning block before creating any Microsoft 365 tenant, Azure subscription, paid license, or cloud resource.
-  - Continue using the established professional-course study method and prepare toward Lab 03.
+  - Continue toward Lab 03 using the owner-approved immersion pilot: introduce an identity lifecycle scenario with fictional data, then teach the concepts and safe local practice needed for each step.
+  - No Microsoft 365 tenant, Azure subscription, paid license, or cloud resource is authorized by this change.
 
 ### Paused / awaiting Coursera access
 
@@ -159,6 +159,14 @@ Complementary track:
 
 The Support Operations Track may receive limited parallel study time, but it should not displace Module 01 or the eventual continuation of Course 3 unless the roadmap is intentionally changed.
 
+## Learning-method pilot checkpoint
+
+- **AI-Assisted Technology Immersion — four-week pilot:** owner approved on 2026-12-29; Ready to Start, not yet evaluated or permanently adopted. Start the four-week clock at the first actual learning session; record the start and review checkpoint then.
+- Keep Module 01 / Lab 03 as the main learning priority and retain the Coursera pause. The complementary AI & Intelligent Automation track remains planned; begin its foundational learning only when recorded as started. Use the flexible allocation in `ROADMAP.md` and the teaching method in `docs/CHATGPT-PROJECT-INSTRUCTIONS.md`.
+- Owner-identified learning gap: familiar with terms from AI-assisted product work, but wants to understand and independently apply HTTP requests/responses, APIs, JSON payloads, webhooks, authentication, error handling and related integration fundamentals. Do not infer implementation competence from familiarity or product milestones.
+- Initial complementary exercise: map a fictional service-request event and inspect a sample HTTP request/response and JSON payload; progress to a reversible local/mock integration only when prerequisites are verified. No external service activation, production connection, API keys, client data or paid consumption.
+- Review observable competence during the pilot: explain the data flow and risks, predict outcomes, troubleshoot a changed/failing scenario, verify results, and repeat with fewer hints. Record meaningful progress and gaps here without marking unperformed work completed. Review at the end of four weeks before deciding whether to adopt or adjust the method.
+
 ## Cloud and paid-resource status
 
 At this checkpoint:
@@ -185,9 +193,9 @@ Update this section when the real account/resource state changes.
 
 ## Immediate next action
 
-Start **Module 01 — Enterprise Identity & Microsoft Cloud Foundations** in its dedicated operational conversation.
+Continue **Module 01 — Enterprise Identity & Microsoft Cloud Foundations** in its dedicated operational conversation using a fictional employee identity lifecycle scenario. Start with the conceptual prerequisites required for the first safe practice; prepare toward the existing Lab 03 without starting or renumbering it prematurely.
 
-**Next safe step:** begin the conceptual Module 01 learning block without creating paid/cloud resources. Keep Course 3 Module 4 paused at its existing checkpoint until Coursera access is restored.
+**Next safe complementary step:** begin with a short, guided HTTP/API/JSON and webhook example using fictional data only, checking comprehension before introducing local implementation or authentication. No paid/cloud resources. Keep Course 3 Module 4 paused at its existing checkpoint until access is restored.
 
 ## Documentation update rule
 

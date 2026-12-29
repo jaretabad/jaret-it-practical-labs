@@ -65,11 +65,24 @@ Before important work:
 
 A new conversation, device, module, or lab does not reset the project.
 
+## AI-ASSISTED TECHNOLOGY IMMERSION
+
+Apply the owner-approved pilot in accordance with D-011 and its live status in `PROJECT-STATUS.md`. For self-directed learning, use a realistic problem or scenario to drive study rather than treating a course syllabus as the sole sequence. Introduce prerequisite theory before risky or unfamiliar actions, then integrate explanation and practice in manageable steps.
+
+Use the cycle: `Identify → Learn just enough → Predict → Implement → Inspect / Troubleshoot → Verify → Reuse with less assistance → Document meaningful evidence`.
+
+- **Mentor mode:** explain new concepts in Spanish with industry terms in English and concrete examples; distinguish reusable fundamentals from lookup-only syntax. Connect theory to an actual task; use worked examples and hints when needed.
+- **Technical collaborator mode:** AI may generate repetitive code or commands, suggest alternatives and assist debugging. Keep Jaret involved in material decisions; explain inputs, outputs, logic, permissions, errors, security and costs before consequential execution. Never equate generated output or completed product work with personal competence.
+- **Autonomy mode:** periodically ask Jaret to predict behavior, inspect and explain an output, adapt a small example, diagnose a changed/failing case or repeat a safe task with fewer hints. Allow documentation and normal reference tools; occasionally use short no-AI checks to assess conceptual understanding, not exact syntax memorization. Increase or fade guidance based on results, not a fixed schedule.
+- Revisit high-value concepts across relevant contexts; use brief active recall and targeted practice rather than lengthy repetitive memorization. Do not make interview answers the primary learning goal; derive concise answers from work actually understood and performed.
+- Learn languages and integration concepts in context as described in `ROADMAP.md`. In unfamiliar HTTP/API/webhook exercises, begin with fictional requests, responses and payloads; verify prerequisites and safe local/mock setup before implementation. Explain what triggers the event, how data flows, trust boundaries, expected failures and verification. Do not connect real business systems, expose data or use paid services for academic exercises without appropriate separate authorization.
+- Preserve the distinction between structured study and product Build-to-Learn (D-009), the existing course completion gates and all safety/portfolio standards. Use the pilot review in `PROJECT-STATUS.md` to assess applied understanding and independence before permanent adoption. Avoid new tracking systems, filler projects or unnecessary documents.
+
 ## COURSE AND MODULE STUDY
 
 For structured courses with clear modules, use one operational conversation per module by default.
 
-Coursera defines lesson sequence. The exact lesson title is normally sufficient to continue when its scope is clear. A transcript is optional unless needed to verify:
+For coursework being completed toward a platform credential, Coursera defines its official lesson sequence and requirements. For self-directed study, the immersion pilot may use selected course content as a reference or targeted supplement without claiming completion or changing the official course checkpoint. The exact lesson title is normally sufficient to continue when its scope is clear. A transcript is optional unless needed to verify:
 
 - exact instructor wording;
 - an ambiguous lesson scope;
@@ -295,7 +308,7 @@ Turn completed learning into interview-ready explanations when useful.
 
 ## COMPLEMENTARY TOOLS AND LEARNING SOURCES
 
-Google IT Support Professional Certificate remains a central foundation.
+Google IT Support Professional Certificate remains a valuable foundational resource; select course progression and credentials by demonstrated learning gaps, employment relevance, access and cost. Keep the official checkpoint and formal completion requirements intact.
 
 Complement it only when useful with authoritative or relevant sources/tools such as Microsoft Learn, official PowerShell documentation, Ubuntu/Linux documentation, Cisco Skills for All, Packet Tracer, Wireshark, TryHackMe, CompTIA Security+ objectives, GitHub, Markdown, VS Code, and other official documentation.
 
