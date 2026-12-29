@@ -178,6 +178,22 @@ Use a single self-contained sanitized document per case by default; the category
 
 ---
 
+## D-011 — Pilot AI-assisted technology immersion and competency-oriented learning
+
+**Decision date:** 2026-12-29
+
+**Status:** OWNER-APPROVED PILOT; permanent adoption pending evaluation
+
+Pilot a practical, scenario-first learning method for four weeks from the first actual session. Favor focused theory at the point of need, guided AI-assisted execution, repeated practice in varied contexts, troubleshooting, evidence-based verification and progressively more independent problem solving over memorization or course completion alone. Use structured courses and certifications selectively without changing their formal completion criteria or restarting completed work.
+
+Retain the primary IT Support / Systems / Cloud / Identity progression and entry-level employment objective; AI Engineering, Agentic AI and Business Automation remain complementary. Start with existing academic work and safe simulated examples; address gaps in HTTP, APIs, JSON, webhooks and integration fundamentals without copying product data, duplicating business projects or changing the scope of D-009. The roadmap defines flexible study allocations; the extended policy defines teaching behavior.
+
+**Rationale:** The owner reports stronger engagement and retention from applying concepts repeatedly in real projects than from memorizing commands or interview answers. AI may accelerate execution but must not replace understanding, validation, debugging, security judgment or independent transfer of skills.
+
+**Evaluation and boundaries:** Review demonstrated competence and remaining gaps after the pilot, then decide whether to adopt, revise or return to the prior method. Preserve all existing completed checkpoints, Lab 01–12 sequence, Support Operations, RW-01 and course status. No paid resources, production changes, new standalone projects or completion claims are authorized by this decision. Record live progress only in `PROJECT-STATUS.md`.
+
+---
+
 ## Decision-log maintenance
 
 Add a new decision only when the choice is material enough that a future conversation would benefit from knowing **what was decided and why**.

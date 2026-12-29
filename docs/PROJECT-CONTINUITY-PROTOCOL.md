@@ -1,6 +1,6 @@
 # Project Continuity Protocol — Jaret IT Practical Labs
 
-Last updated: 2026-10-09
+Last updated: 2026-12-29
 
 ## Purpose
 
@@ -121,7 +121,9 @@ Before beginning a module:
 - preserve prior completed modules and unresolved weak areas;
 - verify the current checkpoint;
 - confirm the exact module title when available;
-- wait for the lesson sequence provided by the course/user rather than pre-teaching future lessons without a reason.
+- for formal course completion, follow the course/user-provided sequence; for approved self-directed scenario-based learning, introduce relevant prerequisites and targeted references at the point of need without claiming course completion.
+
+During the D-011 immersion pilot, the extended ChatGPT policy governs the teaching workflow. Preserve existing course and lab checkpoints, maintain the distinction between study and product execution, and verify applied competence rather than counting generated artifacts as learning. Current pilot progress belongs only in `PROJECT-STATUS.md`.
 
 ### Lesson-title-driven study
 
@@ -162,9 +164,11 @@ The final Study PDF should be generated, visually QA-reviewed, and approved befo
 
 ## 5. Course-module closeout transaction
 
-Use this closeout sequence for major course modules:
+Use this closeout sequence for major structured course modules when the established course workflow applies:
 
 `Coursework → Quiz/graded review → Practical work when applicable → Glossary/weak-area review → Final Study PDF → Visual QA/review → Update PROJECT-STATUS → Verify repository state → Start next module in a new operational conversation`
+
+For self-directed scenario-based study, use a proportionate closeout: `Objective → Meaningful practice → Verification → Independent transfer / remaining gaps → Reviewed evidence if warranted → Update PROJECT-STATUS when material`. A new standalone PDF is not mandatory for every practice session; retain established Study PDF/QA requirements for structured course modules and preserve all earlier reviewed artifacts. Do not mark a formal course module complete from a self-directed exercise alone.
 
 Do not update `ROADMAP.md` for ordinary module progression unless sequence or strategy actually changed.
 
